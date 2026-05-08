@@ -1,0 +1,49 @@
+{
+  "name": "@mikael661/mcp-stripe",
+  "version": "0.1.0",
+  "description": "Read-only Stripe analytics MCP server — MRR, ARR, churn risk, customer dossiers, payment & dispute history for Claude and any MCP client.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "mcp-stripe": "src/server.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "stripe": "^17.4.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "Mikael661 <https://github.com/Mikael661>",
+  "homepage": "https://github.com/Mikael661/mcp-stripe",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mikael661/mcp-stripe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mikael661/mcp-stripe/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stripe",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "revenue",
+    "mrr",
+    "saas",
+    "analytics"
+  ]
+}
